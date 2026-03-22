@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm ryuuthox 👋
 
-<!--
-**ryuuthox/ryuuthox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 1st-year Software Engineering student at **EST Fès**, on a mission to become a high-performance Full-Stack Developer.
 
-Here are some ideas to get you started:
+#### 🚀 Current Focus
+* **Roadmap:** Actively completing the professional *Programming Advices* engineering roadmap.
+* **Mastering:** C++, Object-Oriented Programming (OOP), Data Structures, and Algorithm Analysis.
+* **Goal:** Deeply understanding the "Engine" (Back-End logic) before mastering the "Interface" to build scalable, real-world systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack & Core Skills
+* **Languages:** C++
+* **Engineering:** Object-Oriented Design (OOD), Problem Solving, System Architecture
+
+#### 🔗 Let's Connect
+* **LinkedIn:** [My Professional Profile](https://www.linkedin.com/in/ryuuthox/)
+
+---
+*Note: To maintain a consistent digital footprint across my portfolio and learning platforms, my technical work and certifications are published under my developer alias, **ryuuthox**.*
